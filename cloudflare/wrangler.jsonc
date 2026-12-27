@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "saktha-sarees",
+  "main": "src/index.js",
+  "compatibility_date": "2026-09-01",
+  "assets": {
+    "directory": "../frontend/dist",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  // Wrangler creates this database on the first deploy. Photos are kept in it too.
+  "d1_databases": [{ "binding": "DB" }],
+  "observability": { "enabled": true }
+}

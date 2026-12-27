@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+*.log
+
+# The live shop: sarees, uploaded photos and customer orders
+backend/data
+
+# Cloudflare local files and passwords
+.wrangler
+.dev.vars

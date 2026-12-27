@@ -1,0 +1,362 @@
+{
+  "categories": [
+    {
+      "name": "Ilkal Saree",
+      "slug": "ilkal",
+      "origin": "Ilkal, Karnataka",
+      "note": "A contrasting silk border and pallu, joined to the body by tope teni, a looping technique from the town of Ilkal.",
+      "photo": "/photos/weaves/ilkal.jpg"
+    },
+    {
+      "name": "Mysore Silk",
+      "slug": "mysore-silk",
+      "origin": "Karnataka",
+      "note": "Smooth, fluid silk in a single deep colour, finished with gold zari along the border.",
+      "photo": "/photos/weaves/mysore-silk.jpg"
+    },
+    {
+      "name": "Sungudi Saree",
+      "slug": "sungudi",
+      "origin": "Madurai, Tamil Nadu",
+      "note": "Light cotton covered in tiny tie-dyed dots, traditionally knotted by hand.",
+      "photo": "/photos/weaves/sungudi.jpg"
+    },
+    {
+      "name": "Kanchipuram Cotton",
+      "slug": "kanchipuram-cotton",
+      "origin": "Kanchipuram, Tamil Nadu",
+      "note": "Sturdy cotton with checks or stripes and a contrasting temple border.",
+      "photo": "/photos/weaves/kanchipuram-cotton.jpg"
+    },
+    {
+      "name": "Bengali Cotton",
+      "slug": "bengali-cotton",
+      "origin": "West Bengal",
+      "note": "Crisp tant cotton with a broad, bold border. Made for warm, humid days.",
+      "photo": "/photos/weaves/bengali-cotton.jpg"
+    },
+    {
+      "name": "Kota Cotton",
+      "slug": "kota-cotton",
+      "origin": "Kota, Rajasthan",
+      "note": "An airy weave of tiny square checks called khat, so light it is almost sheer.",
+      "photo": "/photos/weaves/kota-cotton.jpg"
+    }
+  ],
+  "products": [
+    {
+      "name": "Saffron Orange Mysore Silk",
+      "slug": "saffron-orange-mysore-silk",
+      "category": "Mysore Silk",
+      "price": 3300,
+      "salePrice": null,
+      "stock": 6,
+      "description": "A warm saffron orange silk that glows in evening light. Pair it with gold jewellery for a festival or a family function.",
+      "details": {
+        "fabric": "Mysore silk with zari",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Dry clean only. Store wrapped in cotton or muslin."
+      },
+      "images": [
+        "/photos/saffron-orange-mysore-silk-1.jpg",
+        "/photos/saffron-orange-mysore-silk-2.jpg",
+        "/photos/saffron-orange-mysore-silk-3.jpg"
+      ]
+    },
+    {
+      "name": "Laal Red Bengali Cotton",
+      "slug": "laal-red-bengali-cotton",
+      "category": "Bengali Cotton",
+      "price": 1499,
+      "salePrice": 1199,
+      "stock": 9,
+      "description": "A classic red cotton, light enough to wear all day and dressy enough for puja.",
+      "details": {
+        "fabric": "Cotton, tant weave",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Hand wash cold. Starch lightly and iron while damp."
+      },
+      "images": [
+        "/photos/laal-red-bengali-cotton-1.jpg"
+      ]
+    },
+    {
+      "name": "Pon Gold Kanchipuram Cotton",
+      "slug": "pon-gold-kanchipuram-cotton",
+      "category": "Kanchipuram Cotton",
+      "price": 1750,
+      "salePrice": 1450,
+      "stock": 6,
+      "description": "A soft golden saree that suits daytime weddings and temple visits.",
+      "details": {
+        "fabric": "Cotton",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Hand wash cold. Light starch if you like a crisp fall."
+      },
+      "images": [
+        "/photos/pon-gold-kanchipuram-cotton-1.jpg",
+        "/photos/pon-gold-kanchipuram-cotton-2.jpg"
+      ]
+    },
+    {
+      "name": "Neel Blue Kota",
+      "slug": "neel-blue-kota",
+      "category": "Kota Cotton",
+      "price": 1350,
+      "salePrice": null,
+      "stock": 8,
+      "description": "A cool blue, light and easy to move in. Made for long summer days.",
+      "details": {
+        "fabric": "Kota doria cotton",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Hand wash gently. Do not wring. Iron on low heat."
+      },
+      "images": [
+        "/photos/neel-blue-kota-1.jpg"
+      ]
+    },
+    {
+      "name": "Manjal Yellow Sungudi",
+      "slug": "manjal-yellow-sungudi",
+      "category": "Sungudi Saree",
+      "price": 1099,
+      "salePrice": 899,
+      "stock": 3,
+      "description": "Bright turmeric yellow for haldi mornings, Pongal and sunny afternoons.",
+      "details": {
+        "fabric": "Cotton, tie-dyed dots",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Hand wash cold with mild soap for the first few washes. Dry in shade."
+      },
+      "images": [
+        "/photos/manjal-yellow-sungudi-1.jpg"
+      ]
+    },
+    {
+      "name": "Kumkum Red Mysore Silk",
+      "slug": "kumkum-red-mysore-silk",
+      "category": "Mysore Silk",
+      "price": 3250,
+      "salePrice": 2799,
+      "stock": 4,
+      "description": "Deep kumkum red silk with a smooth fall. A traditional choice for brides and close family.",
+      "details": {
+        "fabric": "Mysore silk with zari",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Dry clean only. Store wrapped in cotton or muslin."
+      },
+      "images": [
+        "/photos/kumkum-red-mysore-silk-1.jpg",
+        "/photos/kumkum-red-mysore-silk-2.jpg",
+        "/photos/kumkum-red-mysore-silk-3.jpg"
+      ]
+    },
+    {
+      "name": "Pachai Green Kanchipuram Cotton",
+      "slug": "pachai-green-kanchipuram-cotton",
+      "category": "Kanchipuram Cotton",
+      "price": 1650,
+      "salePrice": null,
+      "stock": 7,
+      "description": "Fresh green set off with silver tones. Lovely with temple jewellery.",
+      "details": {
+        "fabric": "Cotton",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Hand wash cold. Light starch if you like a crisp fall."
+      },
+      "images": [
+        "/photos/pachai-green-kanchipuram-cotton-1.jpg"
+      ]
+    },
+    {
+      "name": "Rose Pink Kota",
+      "slug": "rose-pink-kota",
+      "category": "Kota Cotton",
+      "price": 1399,
+      "salePrice": null,
+      "stock": 7,
+      "description": "A soft pink that flatters every skin tone and moves from day to evening.",
+      "details": {
+        "fabric": "Kota doria cotton",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Hand wash gently. Do not wring. Iron on low heat."
+      },
+      "images": [
+        "/photos/rose-pink-kota-1.jpg"
+      ]
+    },
+    {
+      "name": "Sevvanam Red Sungudi",
+      "slug": "sevvanam-red-sungudi",
+      "category": "Sungudi Saree",
+      "price": 1099,
+      "salePrice": null,
+      "stock": 8,
+      "description": "Cheerful red, made to be worn with fresh flowers in your hair.",
+      "details": {
+        "fabric": "Cotton, tie-dyed dots",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Hand wash cold with mild soap for the first few washes. Dry in shade."
+      },
+      "images": [
+        "/photos/sevvanam-red-sungudi-1.jpg"
+      ]
+    },
+    {
+      "name": "Gramam Red Cotton",
+      "slug": "gramam-red-cotton",
+      "category": "Bengali Cotton",
+      "price": 1299,
+      "salePrice": 1049,
+      "stock": 6,
+      "description": "A vibrant red cotton for everyday wear. It gets softer with every wash.",
+      "details": {
+        "fabric": "Cotton, tant weave",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Hand wash cold. Starch lightly and iron while damp."
+      },
+      "images": [
+        "/photos/gramam-red-cotton-1.jpg"
+      ]
+    },
+    {
+      "name": "Jamun Purple Mysore Silk",
+      "slug": "jamun-purple-mysore-silk",
+      "category": "Mysore Silk",
+      "price": 3200,
+      "salePrice": null,
+      "stock": 0,
+      "description": "Deep jamun purple silk with a quiet, dressy sheen.",
+      "details": {
+        "fabric": "Mysore silk with zari",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Dry clean only. Store wrapped in cotton or muslin."
+      },
+      "images": [
+        "/photos/jamun-purple-mysore-silk-1.jpg",
+        "/photos/jamun-purple-mysore-silk-2.jpg"
+      ]
+    },
+    {
+      "name": "Mangai Yellow and Pink Kanchipuram Cotton",
+      "slug": "mangai-yellow-and-pink-kanchipuram-cotton",
+      "category": "Kanchipuram Cotton",
+      "price": 1599,
+      "salePrice": null,
+      "stock": 4,
+      "description": "Yellow and pink together, the way South Indian weddings love it.",
+      "details": {
+        "fabric": "Cotton",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Hand wash cold. Light starch if you like a crisp fall."
+      },
+      "images": [
+        "/photos/mangai-yellow-and-pink-kanchipuram-cotton-1.jpg"
+      ]
+    },
+    {
+      "name": "Rupali Red and Silver Cotton",
+      "slug": "rupali-red-and-silver-cotton",
+      "category": "Bengali Cotton",
+      "price": 1399,
+      "salePrice": null,
+      "stock": 2,
+      "description": "Red with a silver border that brightens your face in photos.",
+      "details": {
+        "fabric": "Cotton, tant weave",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Hand wash cold. Starch lightly and iron while damp."
+      },
+      "images": [
+        "/photos/rupali-red-and-silver-cotton-1.jpg"
+      ]
+    },
+    {
+      "name": "Chitra Red Sungudi",
+      "slug": "chitra-red-sungudi",
+      "category": "Sungudi Saree",
+      "price": 1050,
+      "salePrice": null,
+      "stock": 12,
+      "description": "A lively red cotton that is simple to drape and simple to care for.",
+      "details": {
+        "fabric": "Cotton, tie-dyed dots",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Hand wash cold with mild soap for the first few washes. Dry in shade."
+      },
+      "images": [
+        "/photos/chitra-red-sungudi-1.jpg",
+        "/photos/chitra-red-sungudi-2.jpg"
+      ]
+    },
+    {
+      "name": "Maragatham Green Kota",
+      "slug": "maragatham-green-kota",
+      "category": "Kota Cotton",
+      "price": 1299,
+      "salePrice": 999,
+      "stock": 10,
+      "description": "Emerald green that looks its best with gold jewellery.",
+      "details": {
+        "fabric": "Kota doria cotton",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Hand wash gently. Do not wring. Iron on low heat."
+      },
+      "images": [
+        "/photos/maragatham-green-kota-1.jpg"
+      ]
+    },
+    {
+      "name": "Maroon Heritage Ilkal",
+      "slug": "maroon-heritage-ilkal",
+      "category": "Ilkal Saree",
+      "price": 2450,
+      "salePrice": null,
+      "stock": 6,
+      "description": "A deep maroon saree with a broad contrasting border, made for festivals and family functions.",
+      "details": {
+        "fabric": "Cotton body, silk border and pallu",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Dry clean for the first wash, then hand wash cold and separately. Dry in shade."
+      },
+      "images": [
+        "/photos/maroon-heritage-ilkal-1.jpg",
+        "/photos/maroon-heritage-ilkal-2.jpg"
+      ]
+    },
+    {
+      "name": "Kempu Red Ilkal",
+      "slug": "kempu-red-ilkal",
+      "category": "Ilkal Saree",
+      "price": 1950,
+      "salePrice": 1650,
+      "stock": 8,
+      "description": "A bright red with a border that stands out. Easy to drape and comfortable all day.",
+      "details": {
+        "fabric": "Cotton body, silk border and pallu",
+        "length": "5.5 m saree, 0.8 m blouse piece",
+        "blouse": "Unstitched blouse piece included",
+        "care": "Dry clean for the first wash, then hand wash cold and separately. Dry in shade."
+      },
+      "images": [
+        "/photos/kempu-red-ilkal-1.jpg"
+      ]
+    }
+  ]
+}
